@@ -1,3 +1,4 @@
+import CartItem from './CartItem';
 import React, { useState } from 'react';
 import { useSelector, useDispatch } from 'react-redux';
 import { addItem } from './CartSlice';
